@@ -2,7 +2,7 @@
   description = "Development environment with Bun.js";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
     flake-utils.url = "github:numtide/flake-utils";
   };
 
@@ -16,7 +16,7 @@
           buildInputs = with pkgs; [
             bun
             # Optional additional tools for JavaScript/TypeScript development
-            nodejs_20
+            nodejs_24
             typescript
             # Version control
             git
